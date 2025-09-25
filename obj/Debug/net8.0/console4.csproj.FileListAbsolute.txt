@@ -1,0 +1,14 @@
+C:\Users\puram tejaswi\source\repos\console4\console4\bin\Debug\net8.0\console4.exe
+C:\Users\puram tejaswi\source\repos\console4\console4\bin\Debug\net8.0\console4.deps.json
+C:\Users\puram tejaswi\source\repos\console4\console4\bin\Debug\net8.0\console4.runtimeconfig.json
+C:\Users\puram tejaswi\source\repos\console4\console4\bin\Debug\net8.0\console4.dll
+C:\Users\puram tejaswi\source\repos\console4\console4\bin\Debug\net8.0\console4.pdb
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.AssemblyInfoInputs.cache
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.AssemblyInfo.cs
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.csproj.CoreCompileInputs.cache
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.dll
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\refint\console4.dll
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.pdb
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\console4.genruntimeconfig.cache
+C:\Users\puram tejaswi\source\repos\console4\console4\obj\Debug\net8.0\ref\console4.dll
